@@ -1,0 +1,89 @@
+{
+  "protocol": "processed-space-time holdout, NOT original-hour holdout",
+  "scope": "inverse reconstruction of w under continuity and bottom boundary; not forecasting",
+  "processed_reference_is_built_from_all_original_hours": true,
+  "no_independent_meteorological_test_or_w_truth": true,
+  "split": {
+    "method": "time-stratified affine-bijection of dense grid rows",
+    "split_seed": 260926,
+    "times": 721,
+    "points_per_time": 12800,
+    "rows_total": 9228800,
+    "per_time": {
+      "train": 8960,
+      "val": 1920,
+      "test": 1920
+    },
+    "counts": {
+      "train": 6460160,
+      "val": 1384320,
+      "test": 1384320
+    },
+    "per_time_affine_parameters_sha256": "ca4c1d89402eca0a2960bb09aeba6f8012f41a63dd1a8a1c67d66bb04fd36cfa",
+    "all_partitions_span_all_time_levels": true,
+    "holdout_unit": "processed space-time grid row, not original POWER hour",
+    "meteorological_independence": false
+  },
+  "seeds": {
+    "network_and_collocation": 2345,
+    "partition": 260926,
+    "validation_sampling": 260927,
+    "test_sampling": 260928,
+    "physics_test_sampling": 260929
+  },
+  "architecture": {
+    "width": 80,
+    "depth": 5,
+    "n_parameters": 65443
+  },
+  "normalization": {
+    "target": "u/S(t), v/S(t)",
+    "S_t": "PCHIP(log S_k) computed from preprocessed original hourly snapshots",
+    "physical_divergence": "S(t)/Lh * r_div",
+    "Lxi_m": 426901.8126132473,
+    "Leta_m": 444779.6076147499,
+    "Lz_m": 290.0,
+    "Lh_m": 435749.03408286016
+  },
+  "loss": {
+    "uv": "mean[(u_bar-u_ref_bar)^2+(v_bar-v_ref_bar)^2] on TRAIN split only",
+    "beta_div": 0.03,
+    "beta_bdy": 1.0
+  },
+  "training": {
+    "epochs_budget": 2500,
+    "batches_per_epoch": 25,
+    "data_batch": 512,
+    "div_batch": 2048,
+    "boundary_batch": 1024,
+    "initial_lr": 0.01,
+    "step_size": 200,
+    "gamma": 0.5,
+    "weight_decay": 1e-06,
+    "checkpoint_selection": "minimum horizontal validation MSE",
+    "best_epoch": 2480,
+    "seconds": 682.0942801970014,
+    "max_gpu_allocated_bytes": 81041920
+  },
+  "validation": {
+    "sample_size": 24000,
+    "best_mse_bar_pair": 0.0009559634923934937
+  },
+  "test": {
+    "sample_size": 100000,
+    "relL2_uv": 0.050217480245830365,
+    "RMSE_uv_mps": 0.676534541449767,
+    "mse_bar_uv": 0.0004887421035766602,
+    "mse_bar_pair": 0.0009774842071533204
+  },
+  "test_physics": {
+    "n_interior": 8192,
+    "n_boundary": 8192,
+    "rms_div_dimless": 0.0633588582277298,
+    "rms_div_phys_sinv": 4.624104732655814e-06,
+    "rms_bdy_bar": 0.0038885395042598248,
+    "rms_bdy_phys_mps": 8.249050394753266e-05,
+    "rms_w_phys_mps": 0.018244338518966754
+  },
+  "model_file": "best_model.pt"
+}

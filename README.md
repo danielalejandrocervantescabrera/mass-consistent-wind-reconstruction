@@ -92,8 +92,14 @@ for experimental details, checkpoints, and limitations.
 
 ## Scientific scope and limitations
 
-The hurricane case uses 61 hourly inputs; five-minute intermediate fields result from temporal interpolation (PCHIP). Horizontal fit at the assimilated hours is **in-sample**. Consistency between the reconstructed vertical velocity and velocity inferred from horizontal divergence is **not validation against measured `w`**. A leave-one-hour-out experiment was not performed. Original raw service HTTP responses and the primary source document for some hurricane-track reference points are not preserved; the numerical input files and reconstruction scripts are supplied.
+The hurricane case uses 61 hourly inputs; five-minute intermediate fields result from temporal interpolation (PCHIP). Horizontal fit at the assimilated hours is **in-sample**. Consistency between the reconstructed vertical velocity and velocity inferred from horizontal divergence is **not validation against measured `w`**. A leave-one-hour-out experiment was not performed. Original raw service HTTP responses are not preserved. The hurricane trajectory reference positions are documented using NHC advisories 20–30 and 23A; the numerical input files and reconstruction scripts are supplied.
 
 NASA POWER data citation and provenance guidance are provided in [docs/DATA_PROVENANCE.md](docs/DATA_PROVENANCE.md). For Spanish-language instructions see [README_ES.md](README_ES.md).
 
 **Licensing:** No software redistribution license has yet been selected; do not interpret public availability as authorization to redistribute or relicense any code or third-party data. The maintainers should add a suitable license after reviewing ownership and attribution obligations.
+
+## Revision R2
+
+The additional experiments, statistical comparisons, sensitivity
+analyses and trained checkpoints supporting Revision R2 are
+available in [reproducibility_R2](reproducibility_R2/README.md).

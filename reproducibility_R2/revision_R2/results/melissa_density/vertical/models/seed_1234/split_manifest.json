@@ -1,0 +1,21 @@
+{
+  "method": "time-stratified affine-bijection of dense grid rows",
+  "split_seed": 260926,
+  "times": 721,
+  "points_per_time": 12800,
+  "rows_total": 9228800,
+  "per_time": {
+    "train": 8960,
+    "val": 1920,
+    "test": 1920
+  },
+  "counts": {
+    "train": 6460160,
+    "val": 1384320,
+    "test": 1384320
+  },
+  "per_time_affine_parameters_sha256": "ca4c1d89402eca0a2960bb09aeba6f8012f41a63dd1a8a1c67d66bb04fd36cfa",
+  "all_partitions_span_all_time_levels": true,
+  "holdout_unit": "processed space-time grid row, not original POWER hour",
+  "meteorological_independence": false
+}

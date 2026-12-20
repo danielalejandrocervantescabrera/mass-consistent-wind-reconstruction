@@ -1,0 +1,118 @@
+{
+  "scientific_scope": "kinematic consistency analysis of reconstructed w; not independent validation of atmospheric vertical velocity",
+  "model_seed": 1234,
+  "checkpoint": "best_model.pt",
+  "model_protocol": "processed-space-time holdout, NOT original-hour holdout",
+  "n_real_hourly_times": 61,
+  "observed_vertical_range_m": [
+    10.0,
+    290.0
+  ],
+  "bottom_boundary_m": 0.0,
+  "internal_kinematic_definition": "w_kin_model(z)=-int_0^z (du_theta/dxi+dv_theta/deta) dz",
+  "observation_kinematic_definition": "Delta w_kin_obs(z)=-int_zmin^z (dU_obs/dxi+dV_obs/deta) dz; compared with w_theta(z)-w_theta(zmin)",
+  "peak_intensity_time": {
+    "index": 46,
+    "key": "20251028T07",
+    "hours_from_start": 46.0,
+    "S_t_mps": 44.17360305786133
+  },
+  "statistics_over_real_hourly_times": {
+    "S_t_mps": {
+      "mean": 30.36196965076884,
+      "std": 5.833699418117302,
+      "min": 22.691085815429684,
+      "max": 44.17360305786133
+    },
+    "rms_wtheta_mps": {
+      "mean": 0.01678754083802004,
+      "std": 0.0023959705309052385,
+      "min": 0.0126655019372079,
+      "max": 0.022385446472778427
+    },
+    "maxabs_wtheta_mps": {
+      "mean": 0.11451370983583029,
+      "std": 0.045245312738245926,
+      "min": 0.050191257148981094,
+      "max": 0.22392725944519043
+    },
+    "rms_w_bottom_mps": {
+      "mean": 0.00014039175716251784,
+      "std": 3.9889348749401676e-05,
+      "min": 8.530581573628283e-05,
+      "max": 0.00025074256108414397
+    },
+    "rms_div_model_sinv": {
+      "mean": 2.0412854507996175e-06,
+      "std": 6.146468474761876e-07,
+      "min": 1.3612201591924327e-06,
+      "max": 3.755012442794992e-06
+    },
+    "rms_wkin_model_mps": {
+      "mean": 0.016782952633834038,
+      "std": 0.0023904460268448884,
+      "min": 0.01267813868878979,
+      "max": 0.02225122642184619
+    },
+    "rmse_wtheta_vs_wkin_model_mps": {
+      "mean": 0.0002870895020140344,
+      "std": 9.310009184790037e-05,
+      "min": 0.00017051958387593542,
+      "max": 0.0006011085610598528
+    },
+    "rmse_wtheta_bc_vs_wkin_model_mps": {
+      "mean": 0.0002443639683096453,
+      "std": 8.292574980361104e-05,
+      "min": 0.0001449606002695395,
+      "max": 0.0005052845976708218
+    },
+    "relL2_wtheta_bc_vs_wkin_model": {
+      "mean": 0.014365809760860543,
+      "std": 0.0035278731845266023,
+      "min": 0.008629824444765804,
+      "max": 0.027778056104292834
+    },
+    "corr_wtheta_bc_vs_wkin_model": {
+      "mean": 0.9998703994592574,
+      "std": 6.793451193579278e-05,
+      "min": 0.9995092499072591,
+      "max": 0.9999560423263317
+    },
+    "rms_wkin_obs_increment_mps": {
+      "mean": 0.01938279942531398,
+      "std": 0.00315286801876574,
+      "min": 0.01545642428105821,
+      "max": 0.029543826759885917
+    },
+    "rmse_wtheta_increment_vs_wkin_obs_mps": {
+      "mean": 0.008926713037671202,
+      "std": 0.002633915095339775,
+      "min": 0.005278330448611548,
+      "max": 0.018370438339255567
+    },
+    "relL2_wtheta_increment_vs_wkin_obs": {
+      "mean": 0.45472600655173673,
+      "std": 0.07349240453541182,
+      "min": 0.3272061297337956,
+      "max": 0.68988440457318
+    },
+    "corr_wtheta_increment_vs_wkin_obs": {
+      "mean": 0.869735878847279,
+      "std": 0.045473119182382886,
+      "min": 0.7030679632919699,
+      "max": 0.93334745683183
+    },
+    "rmse_wtheta_increment_vs_wkin_model_mps": {
+      "mean": 0.00024096394668593615,
+      "std": 8.24187687750242e-05,
+      "min": 0.0001444394013878547,
+      "max": 0.0004996495361984639
+    },
+    "corr_wtheta_increment_vs_wkin_model": {
+      "mean": 0.9998717480237463,
+      "std": 6.771034206744632e-05,
+      "min": 0.9995121904812528,
+      "max": 0.9999555751404905
+    }
+  }
+}

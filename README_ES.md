@@ -142,3 +142,10 @@ bash melissa/scripts/09_recompute_uv_historical.sh
 ```
 
 El ajuste horizontal sobre las 61 horas utilizadas para entrenar fue reproducido. Esto **no** equivale a validación temporal independiente ni a validación de `w` mediante mediciones independientes.
+
+## Segunda revisión (R2)
+
+Los experimentos adicionales, comparaciones estadísticas,
+análisis de sensibilidad y modelos entrenados correspondientes
+a la segunda revisión del manuscrito están disponibles en
+[reproducibility_R2](reproducibility_R2/README.md).
