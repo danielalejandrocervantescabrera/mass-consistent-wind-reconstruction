@@ -9,7 +9,7 @@ The repository includes a time-dependent synthetic vortex with an analytical ref
 <p align="center">
   <img src="docs/images/melissa_streamribbons_seed2345.png"
        alt="Three-dimensional reconstructed streamribbons for Hurricane Melissa"
-       width="680">
+       width="850">
 </p>
 
 <p align="center"><sub>
