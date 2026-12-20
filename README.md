@@ -1,6 +1,6 @@
-# Mass-Consistent Wind Field Reconstruction
+# A mass-consistent neural variational reconstruction method for three-dimensional wind fields
 
-**Reproducibility materials accompanying a research manuscript (under review).**
+Source code, numerical experiments, trained models, and reproducibility materials accompanying the research manuscript submitted to *Applied Intelligence*.
 
 This repository implements *reconstruction* of three-dimensional wind fields, including a vertical velocity component that is **not directly observed**. The model fits observed horizontal components `(u, v)` while penalizing spatial mass-continuity residuals and the lower-boundary condition on `w`. **It is not a weather-forecasting system.**
 
